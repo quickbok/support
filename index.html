@@ -1,0 +1,878 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link rel="icon" href="images/favicon.jpg" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Official Quickbook</title>
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon"><style>
+        
+body {
+  font-family: "Roboto", sans-serif;
+}
+.reglik{
+    background-color: #FFFFFF;
+    fill: #080808;
+    color: #080808;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: #A0A0A0;
+    padding: 6px 15px 6px 15px !important;
+    border-radius: 5px;
+    position: relative;
+    top: 7px;
+    font-weight: 500 !important;
+}
+.navbar-default{
+    background-color: #fff;
+    border-color: #fff;
+    border-bottom: 1 px solid #e7e7e7;
+}
+.suplogo {
+    max-width: 100%;
+    height: 100%;
+}
+.navbar{
+    margin-bottom: 13px;
+}
+.navbar-brand {
+    float: left;
+    height: 60px;
+    padding: 4px 15px;
+    padding-bottom: 10px;
+}
+#myNavbar{
+    border-bottom: 1px solid #d4d4d4;
+}
+.supnavlist{
+    padding-left: 5px;
+}
+.fonmenue{
+    font-size: 11px;
+}
+.supnavlist li {
+    display: inline-block;
+    padding: 0 15px;
+    color: #2b2a2a;
+    font-size: 14px;
+    font-weight: 400;
+}
+.navbar-default .navbar-nav>li>a {
+    color: #000;
+    font-size: 15px;
+    font-weight: 400;
+    margin-top: 5px;
+}
+
+.dropbtn{
+    color: #2b2a2a;
+}
+li.dropdown {
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #fff;
+  min-width: 220px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+  font-weight: 500;
+}
+
+.dropdown-content a:hover {background-color: #f1f1f1;}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+.supnavbot{
+    box-shadow: 0px 1px 1px 0px rgba(197.20000000000002, 196.98565217391305, 196.98565217391305, 0.5);
+}
+.heroheadsup{
+    margin-top: 19%;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+.heroheadsup1{
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: #000;
+}
+.ggraysup{
+    background-color: #F4F5F8;
+    padding: 30px 0px;
+}
+.nesparasup{
+    font-size: 14px;
+    padding-right: 30px;
+}
+.rightimgsup{
+    margin-top:14%;
+    width: 100%;
+}
+.chtsupbtn{
+    background-color: #454545;
+    border-radius: 5px 5px 5px 5px;
+    padding: 13px 50px 13px 50px;
+    color: #fff;
+    font-weight: 500;
+    font-size: 16px;
+    position: relative;
+    top: 30px;
+    margin-right: 20px;
+}
+.producsupcht{
+    background-color: #258F1D;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-radius: 5px 5px 5px 5px;
+    padding: 13px 50px 13px 50px;
+    color: #fff;
+    font-weight: 500;
+    font-size: 16px;
+    position: relative;
+    top: 30px;
+}
+.headatcaup{
+    font-size: 30px;
+    font-weight: 300;
+    margin-top: 50px;
+}
+.headatcaup1{
+    font-size: 20px;
+    font-weight: 300;
+}
+.bordersup{
+    width: 20%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border: 0;
+    border-top: 5px solid #2CA01C;
+}
+.rightsted{
+    padding-left: 35px;
+}
+.psnsup12{
+    width: 70%;
+}
+.coldbld{
+    color: #258F1D;
+    font-weight: 600;
+}
+.cnytsupn
+{
+    font-size: 30px;
+    font-weight: 600;
+    margin-top: 20px;
+}
+.btncalnp{
+    background-color: #2CA01C;
+    border-radius: 8px 8px 8px 8px;
+    padding: 10px 40px 10px 40px;
+    color: #fff;
+}
+.bosidgsupm{
+    margin-top: 50px;
+    background-color: #fff;
+    padding: 10px 20px;
+    box-shadow: 0px 0px 4px 0px rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    height: 125px;
+}
+.paddconpodidj{
+    padding: 50px 0px;
+}
+.aapidtclik{
+    border-radius: 2px 2px 2px 2px;
+    padding: 10px 40px 10px 40px;
+    background-color: #61CE70;
+    color: #fff;
+    position: relative;
+    top: -45px;
+    left: 20%;
+    font-weight: 600;
+}
+.aapidtclik1{
+    border-radius: 2px 2px 2px 2px;
+    padding: 10px 40px 10px 40px;
+    background-color: #61CE70;
+    color: #fff;
+    position: relative;
+    top: -45px;
+    left: 20%;
+    font-weight: 600;
+}
+.aapidtclik1{
+    border-radius: 2px 2px 2px 2px;
+    padding: 10px 40px 10px 40px;
+    background-color: #61CE70;
+    color: #fff;
+    position: relative;
+    top: -95px;
+    left: 60%;
+}
+.proadvsrsa{
+    background-color: #FFFFFF;
+    fill: #141414;
+    color: #141414;
+    border-style: solid;
+    border-width: 2px 2px 2px 2px;
+    border-radius: 10px 10px 10px 10px;
+    padding: 9px 28px 9px 28px;
+    font-weight: 600;
+}
+.mtsafirotp{
+    margin-top: 30px;
+}
+.footer {
+    padding: 40px 0;
+    margin-top: 45px;
+    background: #393B3C;
+}
+.footer a {
+    display: block;
+    color: #fff;
+    line-height: 2.5;
+    font-weight: 200;
+    font-size: 15px;
+}
+.technscls{
+    margin-right: 10px;
+}
+.modal-dialog {
+    width: 90%;
+    margin: 30px auto;
+}
+.black{
+    color: #000;
+}
+.green{
+    color: #3366ff;
+}
+.popuhead{
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.wdttst{
+    width: 62%;
+}
+.paddig20h{
+    padding: 10px 40px;
+}
+.bgwhite{
+    background-color: #fff;
+}
+.headquhepr{
+    font-size: 20px;
+    font-weight: 600;
+    color: #000000;
+}
+.strikpric{
+    font-size: 20px;
+    font-weight: 400;
+    color: #7A7A7A;
+    text-decoration: line-through;
+    margin-top: 12px;
+}
+.rlprsnmod{
+    font-size: 25px;
+    font-weight: 600;
+    color: #000000;
+    margin-top: 12px;
+}
+.txtplanlnk{
+    background-color: #326E38;
+    font-family: "Helvetica", Sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 0px 0px 0px 0px;
+    padding: 015px 0px 015px 0px;
+    width: 100%;
+    color: #fff;
+    margin-bottom: 25px;
+    margin-top: 12px;
+}
+.underline{
+    text-decoration: underline;
+}
+.pahscolmnpric{
+    padding: 7px;
+}
+.pading20{
+    padding: 20px;
+}
+.prpeibo2{
+    border-radius: 8px;
+    height: 400px;
+}
+.imgopsjbd{
+    width: 80%;
+}
+.tebvsstep{
+    font-size: 25px;
+    font-weight: 600;
+    color: #7A7A7A;
+}
+.parcontslin{
+    font-size: 15px;
+    font-weight: 400;
+    color: #7A7A7A;
+    padding: 10px 25px;
+    line-height: 1.9;
+}
+.mjshdrw52{
+    background-color: #F3F2EF !important;
+    padding-top: 1px;
+}
+.btncalnp1{
+    background-color: #4A9E1B;
+    border-radius: 5px 5px 5px 5px;
+    padding: 015px 035px 015px 035px;
+    color: #fff;
+    font-weight: 500;
+    font-size: 15px;
+}
+.marginparqq{
+    margin-top: 50px;
+}
+.par3ppid{
+    display: inline-block;
+    width: 60%;
+    text-align: center;
+    font-weight: 400;
+    font-size: 15px;
+    color: #000;
+}
+.ppimg23{
+    width: 70%;
+}
+.testmonsup{
+    width: 100%;
+}
+.imgartffeast{
+    width: 100%;
+}
+.rsrchead{
+    margin-top: 40px;
+}
+.pcimgse34{
+    width: 100%;
+    
+}
+.chtsupbtn:hover{
+    background-color:#258F1D;
+    text-decoration:none;
+    color:#fff;
+}
+.producsupcht:hover{
+    color:#fff;
+}
+.btncalnp:hover{
+    color:#fff;
+}
+.imgsuctagftwe{
+    display:none;
+}
+.footrerfixno{
+    display: none;
+}
+@-webkit-keyframes fixblinkan {
+    0%, 49% {
+      background-color: #02bf35;
+    }
+    50%, 100% {
+      background-color: #04ce3a;
+    }
+}
+
+@media screen and (max-width: 991px) {
+    .aapidtclik {
+        padding: 7px 27px 7px 27px;
+        top: -29px;
+        left: 16%;
+    }
+    .aapidtclik1 {
+        padding: 7px 27px 7px 27px;
+        top: -75px;
+        left: 49%;
+    }
+    .heroheadsup {
+        margin-top: 5%;
+    }
+    .headredjn3{
+        width: 100%;
+    }
+    .technscls {
+        margin-right: 15px;
+    }
+    .navbar-default .navbar-nav>li>a{
+        font-size: 13px;
+    }
+}
+@media screen and (max-width: 900px) {
+    .ncontshchide{
+        display: none !important;
+    }
+
+}
+@media screen and (max-width: 512px) {
+    .footrerfixno {
+        display: block;
+        background-color: #2CA01C;
+        position: fixed;
+        width: 100%;
+        text-align: center;
+        bottom: 0px;
+        z-index: 1000;
+        padding: 10px;
+        margin-bottom: 0;
+        color: #fff;
+        font-weight: 600;
+        font-size: 21px;
+        -webkit-animation: fixblinkan 1s infinite;  /* Safari 4+ */
+        -moz-animation: fixblinkan 1s infinite;  /* Fx 5+ */
+        -o-animation: fixblinkan 1s infinite;  /* Opera 12+ */
+        animation: fixblinkan 1s infinite;  /* IE 10+, Fx 29+ */
+
+    }
+    .aapidtclik1 {
+        top: -51px;
+        left: 37%;
+    }
+    .aapidtclik {
+        top: -4px;
+        left: 16%;
+    }
+    
+    .chtsupbtn {
+        font-size: 20px;
+        padding: 8px 20px 8px 20px;
+    }
+    .producsupcht {
+        font-size: 20px;
+        padding: 8px 20px 8px 20px;
+    }    
+    .supnavlist{
+        display:none;
+    }
+    .hidembile{
+        display: none;
+    }
+}
+@media screen and (max-width: 426px) {
+    .aapidtclik1 {
+        font-size: 11px;
+        top: -51px;
+        left: 37%;
+        padding: 7px;
+    }
+    .aapidtclik {
+        top: -4px;
+        left: 16%;
+        padding: 7px;
+        font-size: 11px;
+    }
+    .heroheadsup {
+        font-size: 27px;
+    }
+        /* .supnavbot{
+        display:none;
+    } */
+        /* .imgsuctagftwe{
+        display:inline;
+        width:70%;
+    } */
+
+
+}
+@media screen and (max-width: 375px) {
+    .chtsupbtn {
+        font-size: 16px;
+        padding: 8px 20px 8px 20px;
+        margin-right: 10px;
+    }
+    .producsupcht {
+        font-size: 16px;
+        padding: 8px 20px 8px 20px;
+    }    
+
+}
+    </style></head>
+    
+
+<body>
+    <a href="tel:1-888-489-7989">
+        <p class="footrerfixno">
+            Call Toll Free No:- 1-888-489-7989
+        </p>
+    </a>
+
+    <!-- <p class="text-center">
+        <img class="imgsuctagftwe" src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Intuit_QuickBooks_logo.png">
+    </p> -->
+    <div class="supnavbot">
+        <div class="container headredjn3">
+            <nav class="navbar navbar-default">
+                <div class="container-fluid">
+                    <div class="navbar-header">
+                        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                        </button>
+                        <a class="navbar-brand" href="#"><img class="suplogo" src="images/logo.png" alt=""></a>
+                    </div>
+                    <div class="collapse navbar-collapse" id="myNavbar">
+                        <ul class="nav navbar-nav">
+                            <li><a data-toggle="modal" data-target="#myModal">Plans & Pricing</a></li>
+                            <li><a data-toggle="modal" data-target="#myModal1">How It Works</a></li>
+                            <li><a data-toggle="modal" data-target="#myModal2">Support</a></li>
+                        </ul>
+                        <ul class="nav navbar-nav navbar-right">
+                            <li class="ncontshchide"><a href="tel:1-888-489-7989" class="technscls">Technical Support : 1-888-489-7989</a></li>
+                            <!-- <li><a href="#" class="reglik"><span class="glyphicon glyphicon-lock"></span> Register</a></li> -->
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+            <div class="">
+                <ul class="supnavlist">
+                    <li>QuickBooks Support</li>
+                    <li class="dropdown"> 
+                        <a href="javascript:void(0)" class="dropbtn">Topics <span class="glyphicon glyphicon-menu-down fonmenue"></span></a>
+                        <div class="dropdown-content">
+                            <a href="#">Accounting managment</a>
+                            <a href="#">Advanced accounting</a>
+                            <a href="#">Banking</a>
+                            <a href="#">Expenses and vendors</a>
+                            <a href="#">Find and Expert</a>
+                            <a href="#">Get started</a>
+                            <a href="#">Invoices and payments</a>
+                        </div>
+                    </li>
+                    <li class="dropdown"> 
+                        <a href="javascript:void(0)" class="dropbtn">Resources <span class="glyphicon glyphicon-menu-down fonmenue"></span></a>
+                        <div class="dropdown-content">
+                            <a href="#">Find and Expert</a>
+                            <a href="#">Live Bookkeeping</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6">
+                <h4 class="heroheadsup">Hello! Welcome to <br>QuickBooks Support.</h4>
+                <p class="nesparasup">Get instant help for buying, updating and fixing QuickBooks errors</p>
+                <p><a href="tel:1-888-489-7989" class="producsupcht">1-888-489-7989</a></p>
+            </div>
+            <div class="col-md-6 text-center">
+                <img class="rightimgsup" src="images/hero.jpg" alt="">
+            </div>
+        </div>
+        <br>
+        <div class="row">
+            <br>
+            <h3 class="text-center mt-5 headatcaup">Featured articles</h3>
+            <h3 class="text-center mt-5 headatcaup1">Top articles for QuickBooks help</h3>
+            <br>    <br>
+            <div class="col-sm-4">
+                <img class="imgartffeast" src="images/s1.webp" alt=""><br><br>
+                <h4>What are tags and why should I use them?</h4>
+                <p>Find out how tags and groups can give you better insights from QuickBooks Online.</p>
+            </div>
+            <div class="col-sm-4">
+                <img class="imgartffeast" src="images/s2.webp" alt=""><br><br>
+                <h4>What are tags and why should I use them?</h4>
+                <p>Find out how tags and groups can give you better insights from QuickBooks Online.</p>
+            </div>
+            <div class="col-sm-4">
+                <img class="imgartffeast" src="images/s3.webp" alt=""> <br><br>
+                <h4>What are tags and why should I use them?</h4>
+                <p>Find out how tags and groups can give you better insights from QuickBooks Online.</p>
+            </div>
+        </div>
+    </div><br><br>
+    <div class="ggraysup">
+        <div class="container">
+            <div class="row">
+                <h4 class="heroheadsup1 text-center">Learn QuickBooks</h4>
+                <h5 class="text-center">Watch videos on the basics. Find courses for more detailed tips and tricks.</h5>
+                <br>
+                <div class="col-lg-6">
+                    <img class="pcimgse34" src="images/pc.webp" alt="">
+                </div>
+                <div class="col-lg-6 rightsted">
+                    <p class="text-center bordersup"></p>
+                    <h3>Need Instant Help</h3>
+                    <p class="psnsup12">Get in touch with <span class="coldbld">Quickbooks Pro Advisors</span> . Ready to assist you with all Quickbook products</p>
+                    <p class="cnytsupn">1-888-489-<span class="coldbld">7989</span></p>
+                    <br>
+                    <a href="tel:1-888-489-7989" class="btncalnp">Call Now</a>
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="bosidgsupm">
+                                <h4>Webinars</h4>
+                                <p>Start with the basics. Try a 1-hour webinar with an expert to get familiar with QuickBooks.</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="bosidgsupm">
+                                <h4>Tutorials & Videos</h4>
+                                <p>Learn more about QuickBooks by watching our instructional videos.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="row paddconpodidj ">
+            <img class="testmonsup" src="images/test.webp" alt="">
+            <a href="" class="aapidtclik">Click here</a>
+            <a href="" class="aapidtclik1">Learn more</a>
+        </div>
+        <div class="row">
+            <h2 class="text-center">Resources</h2>
+            <div class="col-sm-4">
+                <h4 class="text-center rsrchead">Find an expert</h4>
+                <p class="text-center">Get matched with certified advisors, bookkeepers, and accountants to make business even better.</p>
+                <p class="mtsafirotp text-center"><a href="tel:1-888-489-7989" class="proadvsrsa">Connect Pro Advisor</a></p>
+            </div>
+            
+            <div class="col-sm-4">
+                <h4 class="text-center rsrchead">QuickBooks blog</h4>
+                <p class="text-center">Explore stories and get inspiration for your business.</p>
+                <p class="mtsafirotp text-center"><a href="" class="proadvsrsa">Find your match</a></p>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3">
+                    <a href=""><b>Products</b></a> <br>
+                    <a href="">Accounting software</a>
+                    <a href="">QuickBooks Capital</a>
+                    <a href="">Checks & supplies</a>
+                    <a href="">QuickBooks Desktop</a>
+                    <a href="">QuickBook Enterprise</a>
+                    <a href="">QuickBooks Essentials</a>
+                    <a href="">Bookkeeper services</a>
+                    <a href="">QuickBooks Online</a>
+                    <a href="">QuickBooks Online Advanced</a>
+                    <a href="">Online Payments</a> 
+                    <a href="">Payroll</a>
+                    <a href="">Contractor Payments</a>
+                    <a href="">Point of sale</a>
+                    <a href="">QuickBooks Soloprenuer</a>
+                    <a href="">Time tracking</a>
+                    <a href="">QuickBooks Money</a>
+                    <a href="">See All Products</a>
+                </div>
+                <div class="col-lg-3">
+                    <a href=""><b>Features</b></a><br>
+                    <a href="">Mobile app</a>
+                    <a href="">Financial reporting</a>
+                    <a href="">Bill management</a>
+                    <a href="">Bookkeeping</a>
+                    <a href="">Cash flow management</a>
+                    <a href="">Cloud accounting</a>
+                    <a href="">Direct deposit</a>
+                    <a href="">Employee timesheets</a>
+                    <a href="">Estimates software</a>
+                    <a href="">Tracking expenses</a>
+                    <a href="">Inventory management</a>
+                    <a href="">Invoicing software</a>
+                    <a href="">Mileage tracker</a>
+                    <a href="">Business checking account</a>
+                    <a href="">QuickBooks Integrations</a>
+                    <a href="">Sales tax software</a>
+                    <a href="">Tax deductions</a>
+                    <a href="">Multiple users</a>
+                    <a href="">Mailchimp Integration</a>
+                </div>
+                <div class="col-lg-3">
+                    <a href=""><b>Resources</b></a><br>
+                    <a href="">Blog</a>
+                    <a href="">Learn & Support</a>
+                    <a href="">Product support</a>
+                    <a href="">Tutorials</a>
+                    <a href="">Free invoice generator</a>
+                    <a href="">Invoice templates</a>
+                    <a href="">Paycheck calculator</a>
+                    <a href="">Sales tax calculator</a>
+                    <a href="">Product License Agreement</a>
+                    <a href="">Contact us</a>
+                    <a href="">QuickBooks Apps</a>
+                    <a href="">Compare other software</a>
+                    <a href="">What's new</a>
+                    <a href="">QuickBooks Online vs. Desktop</a>
+                </div>
+                <div class="col-lg-3">
+                    <a href=""><b>Partners</b></a><br>
+                    <a href="">QuickBooks Online</a>
+                    <a href="">For accountants</a>
+                    <a href="">For developers</a>
+                    <a href="">For franchises</a>
+                    <a href="">For business affiliates</a>
+                    <a href="">For solution providers</a>
+                    <a href="">Find a partner</a>
+                </div>
+            </div>
+            <p class="text-center imgfoorlg"><img src="images/flogo.png" alt=""></p>
+        </div>
+    </div>
+
+    <div class="modal fade" id="myModal" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-body mjshdrw52">
+                    <p class="text-right"><button type="button" class="close" data-dismiss="modal">888-489-7989</button></p>
+                    <p class=" popuhead black text-center">Plans for every kind of business</p>
+                    <p class="text-center"><img class="wdttst" src="images/step.webp" alt=""></p>
+                    <p class="text-center">Buy now for 50% off for 3 months* plus <span class="green">free guided setup</span></p>
+                    <div class="row paddig20h">
+                        <div class="col-lg-3 pahscolmnpric">
+                            <div class="bgwhite prpeibo2 pading20">
+                                <p class="headquhepr text-center">Simple Start</p>
+                                <p class="strikpric text-center">$30</p>
+                                <p class="rlprsnmod text-center">$15/mo</p>
+                                <a href=""><p class="txtplanlnk text-center">Choose Plan</p></a>
+                                <p class="underline">Free guided setup</p>
+                                <p class="underline">Income and expenses</p>
+                                <p class="underline">Invoice and payments</p>
+                                <p class="underline">Tax deductions</p>
+                                <p class="underline">General reports</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 pahscolmnpric">
+                            <div class="bgwhite prpeibo2 pading20">
+                                <p class="headquhepr text-center">Essentials</p>
+                                <p class="strikpric text-center">$60</p>
+                                <p class="rlprsnmod text-center">$30/mo</p>
+                                <a href=""><p class="txtplanlnk text-center">Choose Plan</p></a>
+                                <p class="underline">Connect 3 sales channels</p>
+                                <p class="underline">Includes 3 users</p>
+                                <p class="underline">Bill management</p>
+                                <p class="underline">Enter time</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 pahscolmnpric">
+                            <div class="bgwhite prpeibo2 pading20">
+                                <p class="headquhepr text-center">Plus</p>
+                                <p class="strikpric text-center">$90</p>
+                                <p class="rlprsnmod text-center">$45/mo</p>
+                                <a href=""><p class="txtplanlnk text-center">Choose Plan</p></a>
+                                <p class="underline">Connect all sales channels</p>
+                                <p class="underline">Includes 5 users</p>
+                                <p class="underline">Bill management</p>
+                                <p class="underline">Enter time</p>
+                                <p class="underline">Inventory</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 pahscolmnpric">
+                            <div class="bgwhite prpeibo2 pading20">
+                                <p class="headquhepr text-center">Advanced</p>
+                                <p class="strikpric text-center">$200</p>
+                                <p class="rlprsnmod text-center">$100/mo</p>
+                                <a href=""><p class="txtplanlnk text-center">Choose Plan</p></a>
+                                <p class="underline">Data sync with Excel</p>
+                                <p class="underline">Employee expenses</p>
+                                <p class="underline">Batch invoices and expenses</p>
+                                <p class="underline">Custom access controls</p>
+                                <p class="underline">Exclusive premium apps</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="myModal1" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <p class="text-right"><button type="button" class="close" data-dismiss="modal">888-489-7989</button></p>
+                    <p class=" popuhead black text-center">Talk with a certified Pro Advisor</p>
+                    <div class="row">
+                        <div class="col-lg-4 pahscolmnpric">
+                            <div class="prpeibo2 text-center">
+                                <img class="imgopsjbd" src="images/1p.webp" alt="">
+                                <p class="tebvsstep text-center">Step <span class="coldbld">1</span></p>
+                                
+                        </div>
+                        <div class="col-lg-4 pahscolmnpric">
+                            <div class=" prpeibo2 text-center">
+                                <img class="imgopsjbd" src="images/2p.webp" alt="">
+                                <p class="tebvsstep text-center">Step <span class="coldbld">2</span></p>
+                                <p class="parcontslin">Connect with Customer Support Representative <b>24/7 <span class="coldbld">365</span> Days</b></p>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 pahscolmnpric">
+                            <div class=" prpeibo2 text-center">
+                                <img class="imgopsjbd" src="images/3p.webp" alt="">
+                                <p class="tebvsstep text-center">Step <span class="coldbld">3</span></p>
+                                <p class="parcontslin">Instant online Resolution for all Quickbooks issues. <b>Connect <span class="coldbld">Now</span></b></p>
+                            </div>
+                        </div>
+                    </div>
+                        <p class="text-center marginparqq">
+                            <a href="javascript:void(Tawk_API.toggle())" class="btncalnp1">Start Support</a>
+                        </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="myModal2" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <p class="text-right"><button type="button" class="close" data-dismiss="modal">888-489-7989</button></p>
+                    <p class="popuhead black text-center">Talk with a certified Pro Advisor</p>
+                    <p class="text-center"><span class="par3ppid">Welcome to QuickBooks Support. Find an accountant or bookkeeper who knows your niche, speaks your language, or is close by888-489-7989whatever works best for you.</span></p>
+                    <p class="text-center"><img class="ppimg23" src="images/3pp.webp" alt=""></p>
+                    <p class="text-center marginparqq">
+                        <a href="javascript:void(Tawk_API.toggle())" class="btncalnp1 hidembile">Start Support</a>
+                        <a href="tel:1-800-614-8382" class="btncalnp1">1-888-489-7989</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+	<!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/689a126e171f1719311f0bec/1j2ctg07c';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
+</div></body></html>
